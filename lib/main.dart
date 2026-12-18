@@ -70,7 +70,7 @@ class _ContactsScreenState extends State<ContactsScreen> {
           ),
           title: Text("Sushant",style: TextStyle(color: Colors.black,fontSize: 20),),
           subtitle: Text("DL engineer",style: TextStyle(color: Colors.black,fontSize: 12)),
-          trailing: Icon(Icons.call,color: Colors.green,),
+          trailing: Icon(Icons.call,color: Colors.green ,),
         ),
         ListTile(
           leading: CircleAvatar(
